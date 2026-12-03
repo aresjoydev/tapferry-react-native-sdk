@@ -1,0 +1,44 @@
+{
+  "name": "tapferry-react-native-sdk",
+  "version": "1.0.0",
+  "description": "TapFerry 딥링크 SDK for React Native (네이티브 브릿지)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup && tsc -p tsconfig.build.json",
+    "build:types": "tsc -p tsconfig.build.json",
+    "build:bundle": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "react-native": ">=0.73.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsup": "^8.0.0"
+  },
+  "files": [
+    "dist/",
+    "android/",
+    "ios/",
+    "tapferry-react-native-sdk.podspec",
+    "README.ko.md"
+  ],
+  "homepage": "https://tapferry.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aresjoydev/tapferry-react-native-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/aresjoydev/tapferry-react-native-sdk/issues"
+  },
+  "keywords": [
+    "react-native",
+    "deeplink",
+    "deferred-deeplink",
+    "tapferry",
+    "native-bridge"
+  ],
+  "author": "",
+  "license": "SEE LICENSE IN LICENSE"
+}
