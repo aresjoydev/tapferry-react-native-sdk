@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name         = "tapferry-react-native-sdk"
-  s.version      = "1.0.0"
+  s.version      = "1.1.0"
   s.summary      = "TapFerry Deep Link SDK for React Native"
   s.homepage     = "https://tapferry.com"
   s.license      = { :type => "Proprietary", :file => "LICENSE" }

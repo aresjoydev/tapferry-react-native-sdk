@@ -10,43 +10,43 @@
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		AW+NQFXLKGFzxERpzxEbEWvwAac=
+		u+22EVu4w053Mx4xLHgUHaf3V3E=
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		aTFFtY0nadz51I6GQASOeMC9eHI=
+		/rq+1DS0QS7oWBcT5fcYkIutr1g=
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		aTFFtY0nadz51I6GQASOeMC9eHI=
+		/rq+1DS0QS7oWBcT5fcYkIutr1g=
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		E8mnYWAjKILAEtoTrgDEnI+GtaE=
+		fhwxnL/0kvQibXqa3yZ/MDF4Ff0=
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		aTFFtY0nadz51I6GQASOeMC9eHI=
+		/rq+1DS0QS7oWBcT5fcYkIutr1g=
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		AW+NQFXLKGFzxERpzxEbEWvwAac=
+		u+22EVu4w053Mx4xLHgUHaf3V3E=
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<data>
-		Ycb2e0xBWmS+Qyi2uYYRYwNO5ys=
+		PDMqvU5tYql8Oz0Lg4Bc9JGSofY=
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Ycb2e0xBWmS+Qyi2uYYRYwNO5ys=
+		PDMqvU5tYql8Oz0Lg4Bc9JGSofY=
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		LZ3iXyZ4zmzCTXg8iky2+nl+ed8=
+		befXzA8NF7xC7NDPXMouD6UUzDs=
 		</data>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Ycb2e0xBWmS+Qyi2uYYRYwNO5ys=
+		PDMqvU5tYql8Oz0Lg4Bc9JGSofY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -63,70 +63,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			b2AiVS3z0wmreYxPhOMnAF51ozxF5JQA3SoB4/eJnIo=
+			lyPy+bBxOIuXQWQrSP+CYiDMJju93KcBYD/mBNvTQNQ=
 			</data>
 		</dict>
 		<key>Modules/TapFerryCore.swiftmodule/arm64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1cSMh0M8nLsAdfs+LNuMeYPRlp6pwcCSs0NrOc2Vh5A=
+			A6p6Y6/P7ngDv+j0HSUltuqhjI+68gD+117XB+n1/IA=
 			</data>
 		</dict>
 		<key>Modules/TapFerryCore.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1cSMh0M8nLsAdfs+LNuMeYPRlp6pwcCSs0NrOc2Vh5A=
+			A6p6Y6/P7ngDv+j0HSUltuqhjI+68gD+117XB+n1/IA=
 			</data>
 		</dict>
 		<key>Modules/TapFerryCore.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			Sv0C1T5oC0vL7Om4+Lwo9/S19WdhaVtCiPNj13dC0tY=
+			vchi8ewtqTRVBg+5IfxsDJHX52ppnY7tdM/ZQ9j3fVo=
 			</data>
 		</dict>
 		<key>Modules/TapFerryCore.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			1cSMh0M8nLsAdfs+LNuMeYPRlp6pwcCSs0NrOc2Vh5A=
+			A6p6Y6/P7ngDv+j0HSUltuqhjI+68gD+117XB+n1/IA=
 			</data>
 		</dict>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			b2AiVS3z0wmreYxPhOMnAF51ozxF5JQA3SoB4/eJnIo=
+			lyPy+bBxOIuXQWQrSP+CYiDMJju93KcBYD/mBNvTQNQ=
 			</data>
 		</dict>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.package.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8Kg6hr7VHOp+O4Pfb71k2DiVDSWcpLY4fqIpw0wbMEo=
+			LpaIc91CFl0xqY9sXfc4jWP90KVJ7kGi3ZEXXMIuS6I=
 			</data>
 		</dict>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8Kg6hr7VHOp+O4Pfb71k2DiVDSWcpLY4fqIpw0wbMEo=
+			LpaIc91CFl0xqY9sXfc4jWP90KVJ7kGi3ZEXXMIuS6I=
 			</data>
 		</dict>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YEOMHmsukRqIbp8pVCafyFkO703eZTHW+aONL5B+1mI=
+			i32Jb3GUcGtIJnWRN38J3siQLhBjZgKOiCQKnkikiCU=
 			</data>
 		</dict>
 		<key>Modules/TapFerryCore.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			8Kg6hr7VHOp+O4Pfb71k2DiVDSWcpLY4fqIpw0wbMEo=
+			LpaIc91CFl0xqY9sXfc4jWP90KVJ7kGi3ZEXXMIuS6I=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

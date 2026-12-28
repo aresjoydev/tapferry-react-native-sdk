@@ -115,6 +115,10 @@ TapFerrySDK.shared.onDeferredDeepLink((data, error) => {
 });
 ```
 
+A link can carry up to two extra path values (`https://tapferry.com/{slug}/{code}/PARTNER_001/USER_001`).
+`data.dynamicValues` gives them split by segment (`["PARTNER_001", "USER_001"]`, `undefined`/`null` when absent), and
+`data.params["_dynamic"]` holds the same value joined with `/`.
+
 ### 3. Pull API
 
 ```typescript

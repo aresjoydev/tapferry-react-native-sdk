@@ -1,6 +1,6 @@
 {
   "name": "tapferry-react-native-sdk",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "TapFerry 딥링크 SDK for React Native (네이티브 브릿지)",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -20,6 +20,9 @@
   "files": [
     "dist/",
     "android/",
+    "!android/build",
+    "!android/.gradle",
+    "!android/local.properties",
     "ios/",
     "tapferry-react-native-sdk.podspec",
     "README.ko.md"

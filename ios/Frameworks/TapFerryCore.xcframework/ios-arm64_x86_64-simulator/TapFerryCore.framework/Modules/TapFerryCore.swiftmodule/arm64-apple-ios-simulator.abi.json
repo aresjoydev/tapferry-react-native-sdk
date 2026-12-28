@@ -27,8 +27,29 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TapFerryCore"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "TapFerryCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "TapFerryCore"
+      },
+      {
+        "kind": "Import",
+        "name": "Network",
+        "printedName": "Network",
         "declKind": "Import",
         "moduleName": "TapFerryCore"
       },
@@ -299,9 +320,86 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "dynamicValues",
+            "printedName": "dynamicValues",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12TapFerryCore12DeepLinkDataV13dynamicValuesSaySSGSgvp",
+            "mangledName": "$s12TapFerryCore12DeepLinkDataV13dynamicValuesSaySSGSgvp",
+            "moduleName": "TapFerryCore",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12TapFerryCore12DeepLinkDataV13dynamicValuesSaySSGSgvg",
+                "mangledName": "$s12TapFerryCore12DeepLinkDataV13dynamicValuesSaySSGSgvg",
+                "moduleName": "TapFerryCore",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(path:params:shortCode:linkId:)",
+            "printedName": "init(path:params:shortCode:linkId:dynamicValues:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -365,11 +463,34 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:12TapFerryCore12DeepLinkDataV4path6params9shortCode6linkIdACSS_SDyS2SGSSSgSiSgtcfc",
-            "mangledName": "$s12TapFerryCore12DeepLinkDataV4path6params9shortCode6linkIdACSS_SDyS2SGSSSgSiSgtcfc",
+            "usr": "s:12TapFerryCore12DeepLinkDataV4path6params9shortCode6linkId13dynamicValuesACSS_SDyS2SGSSSgSiSgSaySSGSgtcfc",
+            "mangledName": "$s12TapFerryCore12DeepLinkDataV4path6params9shortCode6linkId13dynamicValuesACSS_SDyS2SGSSSgSiSgSaySSGSgtcfc",
             "moduleName": "TapFerryCore",
             "declAttributes": [
               "AccessControl"
@@ -2519,6 +2640,89 @@
                 "declKind": "Accessor",
                 "usr": "c:@M@TapFerryCore@objc(cs)VLDeepLinkData(im)linkId",
                 "mangledName": "$s12TapFerryCore0aB16DeepLinkDataObjCC6linkIdSo8NSNumberCSgvg",
+                "moduleName": "TapFerryCore",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "dynamicValues",
+            "printedName": "dynamicValues",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@TapFerryCore@objc(cs)VLDeepLinkData(py)dynamicValues",
+            "mangledName": "$s12TapFerryCore0aB16DeepLinkDataObjCC13dynamicValuesSaySSGSgvp",
+            "moduleName": "TapFerryCore",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@TapFerryCore@objc(cs)VLDeepLinkData(im)dynamicValues",
+                "mangledName": "$s12TapFerryCore0aB16DeepLinkDataObjCC13dynamicValuesSaySSGSgvg",
                 "moduleName": "TapFerryCore",
                 "implicit": true,
                 "declAttributes": [
@@ -5777,156 +5981,240 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/EventTracker.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/DeepLinkHandler.swift",
+      "kind": "Array",
+      "offset": 1507,
+      "length": 57,
+      "value": "[\"tapferry.com\", \"www.tapferry.com\", \"edge.tapferry.com\"]"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/DeepLinkHandler.swift",
+      "kind": "Array",
+      "offset": 1874,
+      "length": 26,
+      "value": "[\"fp\", \"chooser\", \"vl_ct\"]"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/DeepLinkHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 1932,
+      "length": 4,
+      "value": "\"fp\""
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/DeepLinkHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 1973,
+      "length": 10,
+      "value": "\"_dynamic\""
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/DeepLinkHandler.swift",
+      "kind": "StringLiteral",
+      "offset": 2018,
+      "length": 8,
+      "value": "\"_query\""
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/DeepLinkHandler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2224,
+      "length": 3,
+      "value": "200"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/DeepLinkHandler.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2371,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/DeferredMatchRunner.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1143,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/EventTracker.swift",
       "kind": "Array",
       "offset": 274,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/EventTracker.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/EventTracker.swift",
       "kind": "IntegerLiteral",
       "offset": 340,
       "length": 3,
       "value": "100"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/EventTracker.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/EventTracker.swift",
       "kind": "IntegerLiteral",
       "offset": 976,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/Internal\/NetworkClient.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Internal\/ConnectivityWaiter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 252,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Internal\/ConnectivityWaiter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1731,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Internal\/ConnectivityWaiter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1766,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Internal\/NetworkClient.swift",
       "kind": "IntegerLiteral",
       "offset": 264,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/Internal\/NetworkClient.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Internal\/NetworkClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1929,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Internal\/NetworkClient.swift",
       "kind": "IntegerLiteral",
-      "offset": 2405,
+      "offset": 2692,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/Internal\/Storage.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Internal\/NetworkClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2731,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Internal\/Storage.swift",
       "kind": "StringLiteral",
       "offset": 109,
       "length": 19,
       "value": "\"com.tapferry.sdk.\""
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/Models\/DeepLinkData.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Models\/DeepLinkData.swift",
       "kind": "Dictionary",
-      "offset": 620,
+      "offset": 859,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/Models\/DeferredError.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Models\/DeferredError.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1300,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Models\/DeferredError.swift",
       "kind": "StringLiteral",
-      "offset": 1186,
+      "offset": 1417,
       "length": 14,
       "value": "\"server_error\""
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/Models\/DeferredError.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Models\/DeferredError.swift",
       "kind": "StringLiteral",
-      "offset": 1228,
+      "offset": 1459,
       "length": 14,
       "value": "\"client_error\""
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/Models\/DeferredError.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/Models\/DeferredError.swift",
       "kind": "StringLiteral",
-      "offset": 1274,
+      "offset": 1505,
       "length": 18,
       "value": "\"invalid_response\""
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "StringLiteral",
       "offset": 1008,
       "length": 7,
-      "value": "\"1.0.0\""
+      "value": "\"1.1.0\""
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "StringLiteral",
-      "offset": 1223,
+      "offset": 1284,
       "length": 22,
       "value": "\"https:\/\/tapferry.com\""
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "IntegerLiteral",
-      "offset": 1629,
+      "offset": 1977,
       "length": 1,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1692,
-      "length": 1,
-      "value": "5"
-    },
-    {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1696,
-      "length": 13,
-      "value": "1000000000"
-    },
-    {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 1902,
+      "offset": 2171,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "BooleanLiteral",
-      "offset": 2368,
+      "offset": 2637,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "Array",
-      "offset": 2714,
+      "offset": 2983,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "FloatLiteral",
-      "offset": 4037,
+      "offset": 4459,
       "length": 3,
       "value": "2.0"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "Array",
-      "offset": 4218,
+      "offset": 4640,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "StringLiteral",
-      "offset": 26369,
+      "offset": 26878,
       "length": 8,
       "value": "\"static\""
     },
     {
-      "filePath": "\/Users\/hong\/sources\/tapferry\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
+      "filePath": "\/Users\/hong\/sources\/tapferry\/sdk\/ios-sdk\/Sources\/TapFerryCore\/TapFerrySDK.swift",
       "kind": "StringLiteral",
-      "offset": 29822,
+      "offset": 30331,
       "length": 26,
       "value": "\"^[A-Za-z0-9_\\-]{1,100}$\""
     }
